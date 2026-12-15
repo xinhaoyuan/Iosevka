@@ -33,8 +33,8 @@ template_common_end = """
 # Override default building weights
 # When buildPlans.<plan name>.weights is absent, all weights would built and mapped to
 # default values.
-# IMPORTANT : Currently "menu" and "css" property only support numbers between 0 and 1000.
-#             and "shape" properly only supports number between 100 and 900 (inclusive).
+# IMPORTANT : Currently "menu" and "css" property only support numbers between 1 and 1000.
+#             and "shape" properly only supports number between 100 and 1000 (inclusive).
 #             If you decide to use custom weights you have to define all the weights you
 #             plan to use otherwise they will not be built.
 [buildPlans.{font-id}.weights.regular]
@@ -85,7 +85,7 @@ css   = "italic"
 # Override default building widths
 # When buildPlans.<plan name>.widths is absent, all widths would built and mapped to
 # default values.
-# IMPORTANT : Currently "shape" property only supports numbers between 434 and 664 (inclusive),
+# IMPORTANT : Currently "shape" property only supports numbers between 416 and 720 (inclusive),
 #             while "menu" only supports integers between 1 and 9 (inclusive).
 #             The "shape" parameter specifies the unit width, measured in 1/1000 em. The glyphs'
 #             width are equal to, or a simple multiple of the unit width.
@@ -115,38 +115,38 @@ from = ["{font-id}"]
 
 templates = {
     "normal": template_common_begin + """
-[buildPlans.{font-id}.variants.design]
-percent = 'dots'
-asterisk = 'hex-low'
-brace = 'straight'
+    [buildPlans.{font-id}.variants.design]
+    percent = 'dots'
+    asterisk = 'hex-low'
+    brace = 'straight'
 
-[buildPlans.{font-id}.variants.italic]
-g = 'double-storey'
+    [buildPlans.{font-id}.variants.italic]
+    g = 'double-storey'
     """ + template_common_end,
-    "rounded": template_common_begin + """
-[buildPlans.{font-id}.variants]
-inherits = "ss12"
 
-[buildPlans.{font-id}.variants.design]
-capital-j = "flat-hook-serifed"
-a = "single-storey-earless-corner-serifed"
-f = "flat-hook-serifless-crossbar-at-x-height"
-g = "single-storey-flat-hook-earless-corner"
-t = "flat-hook"
-w = "curly-serifless"
-y = "cursive-flat-hook-serifless"
-zero = "slashed"
-one = "no-base"
-four = "closed-serifless"
-five = "upright-arched-serifless"
-six = "closed-contour"
-seven = "curly-serifless"
-eight = "two-circles"
-nine = "closed-contour"
-asterisk = "hex-low"
-paren = "flat-arc"
-brace = 'straight'
-percent = "rings-continuous-slash"
+    "rounded": template_common_begin + """
+    [buildPlans.{font-id}.variants]
+    inherits = 'ss12'
+
+    [buildPlans.{font-id}.variants.design]
+    capital-j = 'flat-hook-serifed'
+    f = 'flat-hook-serifless-crossbar-at-x-height'
+    m = 'earless-corner-double-arch-serifless'
+    t = 'flat-hook'
+    w = 'straight-flat-top-serifless'
+    y = 'cursive-flat-hook-serifless'
+    zero = 'slashed'
+    one = 'no-base'
+    four = 'closed-serifless'
+    five = 'upright-arched-serifless'
+    six = 'closed-contour'
+    seven = 'curly-serifless'
+    eight = 'two-circles'
+    nine = 'closed-contour'
+    asterisk = 'hex-low'
+    brace = 'straight'
+    number-sign = 'upright'
+    percent = 'rings-continuous-slash'
     """ + template_common_end,
 }
 
