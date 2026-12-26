@@ -129,24 +129,23 @@ templates = {
     inherits = 'ss12'
 
     [buildPlans.{font-id}.variants.design]
-    capital-j = 'flat-hook-serifed'
-    f = 'flat-hook-serifless-crossbar-at-x-height'
-    m = 'earless-corner-double-arch-serifless'
-    t = 'flat-hook'
-    w = 'straight-flat-top-serifless'
-    y = 'cursive-flat-hook-serifless'
-    zero = 'slashed'
-    one = 'no-base'
-    four = 'closed-serifless'
-    five = 'upright-arched-serifless'
-    six = 'closed-contour'
-    seven = 'curly-serifless'
-    eight = 'two-circles'
-    nine = 'closed-contour'
-    asterisk = 'hex-low'
-    brace = 'straight'
-    number-sign = 'upright'
-    percent = 'rings-continuous-slash'
+    one = "no-base"
+    six = "closed-contour"
+    eight = "two-circles"
+    nine = "closed-contour"
+    zero = "slashed"
+    capital-g = "flat-bottom-serifless-hooked"
+    capital-j = "flat-hook-serifed"
+    f = "flat-hook-serifless"
+    g = "single-storey-flat-hook-earless-corner"
+    m = "flat-top-serifless"
+    n = "flat-top-straight-serifless"
+    t = "flat-hook"
+    w = "straight-flat-top-serifless"
+    y = "cursive-flat-hook-serifless"
+    asterisk = "hex-low"
+    brace = "straight"
+    percent = "dots"
     """ + template_common_end,
 }
 
