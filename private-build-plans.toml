@@ -11,23 +11,28 @@ noLigation = true
 
     [buildPlans.IosevkaXy2.variants.design]
     one = "no-base"
+    two = "straight-neck-serifless"
     six = "straight-bar"
+    seven = "straight-serifless"
     eight = "two-circles"
     nine = "straight-bar"
     zero = "slashed"
     capital-g = "flat-bottom-serifless-hooked"
     capital-j = "flat-hook-serifed"
     c = "serifless"
-    f = "flat-hook-serifless"
-    g = "single-storey-flat-top-serifless"
-    i = "hooky"
+    f = "flat-hook-serifless-crossbar-at-x-height"
+    g = "single-storey-earless-corner"
+    i = "serifed"
     j = "flat-hook-serifed"
+    l = "serifed"
     m = "flat-top-serifless"
     n = "flat-top-straight-serifless"
+    r = "hookless-serifless"
     t = "flat-hook"
     w = "straight-flat-top-serifless"
     y = "straight-serifless"
     asterisk = "hex-low"
+    underscore = "high"
     brace = "straight"
     dollar = "through"
     percent = "dots"
@@ -41,6 +46,11 @@ css = 400
 shape = 700
 menu = 700
 css = 700
+
+[buildPlans.IosevkaXy2.widths.Normal]
+shape = 500
+menu = 5
+css = "normal"
 
 [buildPlans.IosevkaXy2.slopes.Upright]
 angle = 0
